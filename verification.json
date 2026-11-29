@@ -1,0 +1,19 @@
+{
+  "backend_tests_passed": 42,
+  "backend_tests_failed": 0,
+  "model_checksum_and_probe_parity": "PASS",
+  "python_source_syntax": "PASS",
+  "dataset_matches_supplied_file": true,
+  "model_retrained": true,
+  "evaluation": {
+    "dataset_rows": 159571,
+    "training_rows": 127656,
+    "test_rows": 31915,
+    "micro_f1": 0.7352901209403452,
+    "macro_f1": 0.6174904073987993,
+    "exact_match_accuracy": 0.9075043083189722,
+    "hamming_loss": 0.02034570995874458
+  },
+  "streamlit_ui_tests": "NOT RUN: package installation blocked by network/DNS restrictions",
+  "windows_launcher": "NOT RUN: Linux environment"
+}

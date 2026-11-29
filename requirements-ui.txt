@@ -1,0 +1,5 @@
+# Streamlit dashboard dependencies (compatible with width= and icon= APIs).
+streamlit>=1.55,<2
+plotly>=6.5,<7
+pandas==2.2.3
+tzdata>=2025.2

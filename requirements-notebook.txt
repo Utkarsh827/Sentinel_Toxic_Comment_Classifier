@@ -1,0 +1,4 @@
+# Optional. Only needed to run the training notebook or export in VS Code.
+ipykernel>=6.29,<8
+matplotlib>=3.9,<4
+# Keep the original training environment's numpy, scipy, sklearn and joblib.
