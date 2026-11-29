@@ -1,4 +1,4 @@
-# Sentinel — Toxic Comment Classifier (Ready to Run)
+# Sentinel — Toxic Comment Classifier 
 
 ## Start on Windows / VS Code
 
